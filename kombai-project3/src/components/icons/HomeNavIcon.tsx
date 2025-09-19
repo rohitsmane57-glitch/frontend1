@@ -1,0 +1,4 @@
+import * as React from "react";
+import type { SVGProps } from "react";
+const Component = (props: SVGProps<SVGSVGElement>) => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 25 25" {...props}><defs><linearGradient xmlns="http://www.w3.org/2000/svg" id="prefix__a" x1={0} x2={31.875} y1={12.5} y2={12.5} gradientUnits="userSpaceOnUse"><stop offset={0.09} stopColor="#B784B7" /><stop offset={1} stopColor="#513A51" /></linearGradient></defs><path xmlns="http://www.w3.org/2000/svg" fill="url(#prefix__a)" d="M8.73 23.467v-3.822c0-.976.839-1.767 1.873-1.767h3.782c.497 0 .973.186 1.325.517.35.332.548.781.548 1.25v3.822c-.003.405.166.795.469 1.083s.715.45 1.145.45h2.58a4.68 4.68 0 0 0 3.215-1.249A4.16 4.16 0 0 0 25 20.722V9.834c0-.918-.432-1.789-1.178-2.378L15.045.845C13.518-.314 11.33-.277 9.849.934L1.272 7.456C.49 8.027.023 8.901 0 9.834v10.877C0 23.08 2.036 25 4.548 25h2.52c.894 0 1.62-.68 1.627-1.522z" /></svg>;
+export default Component;
